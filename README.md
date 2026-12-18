@@ -38,6 +38,9 @@ the lecture, which it must beat.
   most 512 pixels.
 - No photos of people without their agreement, and nothing private.
 - The full dataset is uploaded to Drive (link recorded in `data/`).
+- Known limitation (state in the report): the file header stores width,
+  height, and step in 16-bit fields, so values above 65535 are not
+  representable — irrelevant at this dataset's ≤512 px size.
 
 ## Repository Structure
 

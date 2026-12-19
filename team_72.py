@@ -21,8 +21,6 @@ Run it with:  python team_72.py   (encodes/decodes every photo of DATA for
 every value of SETTINGS and prints CR and RMSE).
 """
 
-from __future__ import annotations
-
 from pathlib import Path
 
 import numpy as np
